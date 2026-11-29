@@ -1,0 +1,1 @@
+# soulbound-badges-metadata
