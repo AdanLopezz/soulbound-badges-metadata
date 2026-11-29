@@ -1,0 +1,20 @@
+{
+  "name": "Insignia Pionero — Nivel Bronce",
+  "symbol": "KIO-BRZ",
+  "description": "Certificado Soulbound oficial otorgado por completar tu primera compra verificada en Kiosko Web3.",
+  "image": "https://raw.githubusercontent.com/solana-developers/opos-asset/main/assets/CompressedNFTs/image.png",
+  "attributes": [
+    { "trait_type": "Nivel", "value": "Bronce" },
+    { "trait_type": "Hito", "value": "1ra Compra" },
+    { "trait_type": "Transferible", "value": "No (Soulbound)" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/solana-developers/opos-asset/main/assets/CompressedNFTs/image.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Certificado Cliente Frecuente — Nivel Plata",
+  "symbol": "KIO-SLV",
+  "description": "Certificado Soulbound oficial otorgado por alcanzar 3 compras verificadas en Kiosko Web3.",
+  "image": "https://raw.githubusercontent.com/solana-developers/opos-asset/main/assets/CompressedNFTs/image.png",
+  "attributes": [
+    { "trait_type": "Nivel", "value": "Plata" },
+    { "trait_type": "Hito", "value": "3 Compras" },
+    { "trait_type": "Transferible", "value": "No (Soulbound)" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/solana-developers/opos-asset/main/assets/CompressedNFTs/image.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
